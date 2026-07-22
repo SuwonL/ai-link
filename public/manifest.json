@@ -1,0 +1,14 @@
+{
+  "name": "AI Link - AI 출산 준비 비서",
+  "short_name": "AI Link",
+  "description": "임신부터 돌까지, AI가 기억하는 개인 맞춤형 출산 준비 비서",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#fff5f6",
+  "theme_color": "#f8415f",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
